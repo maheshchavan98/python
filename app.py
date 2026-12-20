@@ -6,7 +6,7 @@ app = Flask(__name__)
 def home():
     return """<!doctype html>
     <html><head><title>Python Sample</title></head>
-    <body><h1>Hello from Python!</h1>
+    <body><h1>Hello from Mahesh</h1>
     <p>Served by Flask in a Docker container.</p></body></html>"""
 
 if __name__ == "__main__":
