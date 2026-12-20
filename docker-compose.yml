@@ -1,0 +1,7 @@
+services:
+  nginx:
+    image: python:latest
+    container_name: python-container
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
